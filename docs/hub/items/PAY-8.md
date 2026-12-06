@@ -20,7 +20,7 @@ tareas:
   - id: T3
     titulo: prubeas de atentado
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
 ramas_vinculadas: []
 ---
