@@ -10,7 +10,7 @@ tareas:
   - id: T1
     titulo: Modelo de cupones
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T2
     titulo: Aplicar cupón en el checkout
