@@ -22,7 +22,8 @@ tareas:
     asignado: null
     hecha: false
     depende_de: null
-ramas_vinculadas: []
+ramas_vinculadas:
+  - chore/logging
 ---
 
 Subir el SDK del procesador a la v4 antes de que deprecien la v3.
