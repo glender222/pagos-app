@@ -1,9 +1,8 @@
 clave: PAY
 rama_base: main
 ramas_ignoradas:
-  - dependabot/**
-  - experimento-graphql
+  - "dependabot/**"
 archivos_ignorados:
   - "**/*.lock"
-  - docs/**
+  - "docs/**"
 dias_actividad: 30
