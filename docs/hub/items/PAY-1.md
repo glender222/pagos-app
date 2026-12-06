@@ -1,7 +1,7 @@
 ---
 id: PAY-1
 tipo: feature
-titulo: Cupones de descuento
+titulo: Cupones de descuento (porcentaje)
 estado: propuesta
 owner: glender222
 modulos:
@@ -19,3 +19,5 @@ tareas:
     depende_de: T1
 ramas_vinculadas: []
 ---
+
+Cupones porcentuales aplicados en el checkout.
