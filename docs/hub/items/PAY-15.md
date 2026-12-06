@@ -2,7 +2,7 @@
 id: PAY-15
 tipo: feature
 titulo: dgfdfgdf
-estado: propuesta
+estado: en_curso
 owner: Noproblem4
 modulos:
   - checkout
