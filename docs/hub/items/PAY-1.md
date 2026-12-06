@@ -2,7 +2,7 @@
 id: PAY-1
 tipo: feature
 titulo: Cupones de descuento (porcentaje)
-estado: propuesta
+estado: en_curso
 owner: glender222
 modulos:
   - src/checkout
