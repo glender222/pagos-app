@@ -17,6 +17,11 @@ tareas:
     asignado: beto
     hecha: true
     depende_de: T1
+  - id: T3
+    titulo: prubeas de atentado
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
 
