@@ -14,7 +14,7 @@ tareas:
     depende_de: null
   - id: T2
     titulo: Aplicar cupón en el checkout
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: T1
 ramas_vinculadas: []
