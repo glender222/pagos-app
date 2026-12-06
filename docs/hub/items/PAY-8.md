@@ -19,7 +19,7 @@ tareas:
     depende_de: T1
   - id: T3
     titulo: prubeas de atentado
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
 ramas_vinculadas: []
