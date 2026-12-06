@@ -9,7 +9,7 @@ modulos:
 tareas:
   - id: T1
     titulo: Reproducir el error de redondeo
-    asignado: glender222
+    asignado: null
     hecha: false
     depende_de: null
   - id: T2
