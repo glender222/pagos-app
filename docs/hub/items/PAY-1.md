@@ -9,7 +9,7 @@ modulos:
 tareas:
   - id: T1
     titulo: Modelo de cupones
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T2
