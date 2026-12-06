@@ -2,7 +2,7 @@
 id: PAY-14
 tipo: chore
 titulo: Actualizar SDK v4
-estado: inventado
+estado: propuesta
 owner: beto
 modulos:
   - src/sdk
