@@ -9,7 +9,7 @@ modulos:
 tareas:
   - id: T1
     titulo: sdfsdf
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T2
